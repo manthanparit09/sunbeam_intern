@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Maximum Steps</title>
+</head>
+<body>
+
+    <h2>User With Maximum Steps</h2>
+
+    {% if user %}
+
+        <p>Name: {{ user.name }}</p>
+        <p>Age: {{ user.age }}</p>
+        <p>City: {{ user.city }}</p>
+        <p>Steps: {{ user.steps }}</p>
+        <p>Pulse: {{ user.pulse }}</p>
+        <p>Oxygen: {{ user.oxygen }}</p>
+        <p>Temperature: {{ user.temperature }}</p>
+
+    {% else %}
+
+        <p>No records available.</p>
+
+    {% endif %}
+
+    <br>
+    <a href="/">Home</a>
+
+</body>
+</html>
